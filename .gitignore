@@ -1,23 +1,59 @@
-### AL ###
-#Template for AL projects for Dynamics 365 Business Central
-#launch.json folder
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor/IDE settings (often personal)
 .vscode/
-#Cache folder
-.alcache/
-#Symbols folder
-.alpackages/
-#Snapshots folder
-.snapshots/
-#Testing Output folder
-.output/
-#Extension App-file
-*.app
-#Rapid Application Development File
-rad.json
-#Translation Base-file
-*.g.xlf
-#License-files
-*.bclicense
-*.flf
-#Test results file
-TestResults.xml
+.idea/
+
+# Logs
+*.log
+
+# Secrets (don’t commit)
+.env
+.env.*
+!.env.example
+
+# Build/output (frontend tooling)
+dist/
+build/
+out/
+
+# Local tooling caches
+.cache/
+.tmp/
+temp/
+
+# ---- Web project (HTML/CSS/JS + PHP) additions ----
+
+# Node / frontend tooling
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+.pnpm-store/
+.parcel-cache/
+.vite/
+.vite-cache/
+.eslintcache
+.stylelintcache
+
+# PHP dependencies (Composer)
+vendor/
+
+# PHP runtime / framework caches (safe even if you don't use them yet)
+.phpunit.result.cache
+.php_cs.cache
+.php-cs-fixer.cache
+.phpstan/
+psalm.xml.cache
+/.phpactor.json
+
+# Server/local dev artifacts
+*.pid
+
+# (Optional) local Apache/Nginx config copies, if you keep them per-developer
+# *.local.conf
+# *.local.nginx.conf
