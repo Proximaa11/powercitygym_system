@@ -1,0 +1,9 @@
+
+.RegisterForm,
+.LoginForm {
+	border: 1px solid #1C6EA4;
+	padding: 20px;
+	width: 320px;
+	margin: 40px auto;
+	box-sizing: border-box;
+}
